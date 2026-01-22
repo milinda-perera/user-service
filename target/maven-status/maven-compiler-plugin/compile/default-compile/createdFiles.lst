@@ -1,0 +1,5 @@
+com/milinda/mos/userservice/repository/UserRepository.class
+com/milinda/mos/userservice/model/User.class
+com/milinda/mos/userservice/dto/UserRequest.class
+com/milinda/mos/userservice/controller/UserController.class
+com/milinda/mos/userservice/UserServiceApplication.class
